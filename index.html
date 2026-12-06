@@ -54,6 +54,8 @@
   nav.dots a { width: 9px; height: 9px; border-radius: 50%; background: rgba(255,255,255,.25); display: block; }
   nav.dots a.on { background: var(--gold); }
   footer { color: var(--muted); font-size: 14px; }
+  .status { margin-top: 26px; max-width: 900px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; }
+  .status p { max-width: none; }
   @media (max-width: 820px) { .two { grid-template-columns: 1fr; } nav.dots { display: none; } html { scroll-snap-type: none; } }
 </style>
 </head>
@@ -126,6 +128,11 @@
     <li><b>171 tests</b>Core layout, shovel, easel path and table-world logic under test</li>
     <li><b>Real footage</b>The trailer is driven by the app's own scripted promo mode</li>
   </ul>
+  <div class="status">
+    <span class="tag">Status</span>
+    <p><b>In active development.</b> The source code is not on GitHub yet: I am still deciding whether CardOS will be open source or closed source, so this page shows the work through the trailer and screenshots instead of a repository.</p>
+    <p class="muted">CardOS would fit naturally with the Grok Imagine media library page: the same images and videos people already keep there, laid out on a living table where they can be sorted, compared, shown and played.</p>
+  </div>
 </section>
 
 <section id="grok">
